@@ -1,0 +1,11 @@
+course,topics
+Programming in Python,"Python programming, data structures, algorithms, git"
+Database Management Systems,"SQL, relational databases, MySQL, normalization"
+Statistics for Data Science,"Statistics, hypothesis testing, probability, Excel"
+Machine Learning,"Machine learning, scikit-learn, pandas, numpy, model evaluation"
+Java Programming,"Core Java, OOP, collections"
+Web Technologies,"HTML, CSS, JavaScript, REST APIs"
+Big Data Analytics,"Hadoop, MapReduce, Hive"
+Data Visualization,"Data visualization, Tableau, dashboards"
+Operating Systems,"Linux, shell scripting, process management"
+Soft Skills,"Communication skills, teamwork"
